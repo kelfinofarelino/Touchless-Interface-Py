@@ -9,7 +9,8 @@ Project ini adalah aplikasi **Computer Vision** sederhana namun canggih yang mem
 Menggunakan kekuatan **Google MediaPipe** untuk pelacakan tangan yang presisi dan **OpenCV** untuk pemrosesan citra.
 
 ## 📸 Demo
-*(Disini kamu harus menaruh GIF atau Screenshot saat program dijalankan agar orang langsung paham!)*
+https://github.com/user-attachments/assets/123acaea-58ad-410f-9bae-151caca9a087
+
 ## 🚀 Fitur
 Mendeteksi gesture tangan dan menerjemahkannya menjadi perintah:
 * 🖐 **5 Jari Terbuka:** `Swipe Up`
