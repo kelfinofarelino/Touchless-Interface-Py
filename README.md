@@ -42,8 +42,6 @@ Script ini bekerja dengan langkah-langkah berikut:
 3. Menghitung posisi ujung jari (`TIP`) relatif terhadap pangkal jari (`MCP`).
 4. Menggunakan logika `if-else` untuk menentukan gesture berdasarkan kombinasi jari yang terangkat.
 
-## 🤝 Kontribusi
 Silakan fork repository ini dan buat Pull Request jika kamu ingin menambahkan gesture baru!
-
 ---
-Made with ❤️ by [Nama Kamu]
+Made by kelfinofarelino
